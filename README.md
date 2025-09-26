@@ -1,18 +1,9 @@
 # pug-learn
 
-This template should help get you started developing with Vue 3 in Vite.
+## 通过使用pug模板引擎，实现vue3的模板渲染
 
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
+- 为了防止pug和vue的语法冲突，比如循环，所以禁用pug高级语法
+- 使用pnpm lint来检查是否存在pug高级语法，如果有则报错
 
 ## Project Setup
 
@@ -32,7 +23,7 @@ pnpm dev
 pnpm build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+### Lint with [ESLint](https://eslint.org/) include pub advanced syntax
 
 ```sh
 pnpm lint
